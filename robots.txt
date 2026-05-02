@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://github.com/chucl0836-lang/tu-thuocthich24h.git
